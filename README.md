@@ -2,6 +2,8 @@
 
 > RAG-based knowledge base Q&A plugin for Obsidian — select folders, ask questions, get AI answers with source tracing.
 
+**English** | [中文](README_CN.md)
+
 一个为 Obsidian 打造的 **RAG（检索增强生成）** 知识库问答插件。核心理念：**选一个文件夹提问，AI 基于笔记内容精准回答，每句话都能追溯到原文的具体章节。**
 
 ## Features
