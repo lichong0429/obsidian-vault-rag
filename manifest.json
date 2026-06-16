@@ -1,0 +1,9 @@
+{
+  "id": "vault-rag",
+  "name": "VaultRAG",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "RAG-based knowledge base Q&A. Select folders, ask questions, get AI answers with source tracing.",
+  "author": "VaultRAG",
+  "isDesktopOnly": true
+}
